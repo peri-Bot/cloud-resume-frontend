@@ -1,0 +1,118 @@
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	line-height: 1.6;
+	background-color: #f4f4f4;
+	color: #333;
+	margin: 0;
+	padding: 0;
+}
+
+.container {
+	max-width: 900px;
+	margin: 30px auto;
+	background: #fff;
+	padding: 40px;
+	box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+}
+
+header {
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+h1 {
+	font-size: 2.5em;
+	margin-bottom: 10px;
+	color: #2c3e50;
+}
+
+.summary {
+	font-size: 1.1em;
+	color: #555;
+	text-align: left;
+	border-left: 4px solid #3498db;
+	padding-left: 15px;
+	margin-top: 20px;
+}
+
+h2 {
+	font-size: 1.8em;
+	color: #3498db;
+	border-bottom: 2px solid #3498db;
+	padding-bottom: 5px;
+	margin-top: 40px;
+	margin-bottom: 20px;
+}
+
+h3 {
+	font-size: 1.3em;
+	color: #2c3e50;
+	margin-bottom: 5px;
+}
+
+.job,
+.project,
+.education-item,
+.certification-item {
+	margin-bottom: 25px;
+}
+
+.job-header,
+.project-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	flex-wrap: wrap;
+}
+
+.date-location {
+	font-style: italic;
+	color: #777;
+	font-size: 0.9em;
+}
+
+ul {
+	list-style-type: disc;
+	padding-left: 20px;
+}
+
+li {
+	margin-bottom: 10px;
+}
+
+.skills p {
+	background-color: #ecf0f1;
+	padding: 15px;
+	border-radius: 5px;
+}
+
+a {
+	color: #3498db;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.container {
+		padding: 20px;
+		margin: 15px;
+	}
+
+	h1 {
+		font-size: 2em;
+	}
+
+	.job-header {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.date-location {
+		margin-top: 5px;
+	}
+}
